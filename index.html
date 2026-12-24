@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نبض تك | متجر التقنية والأدوات الذكية وتطبيقات مفيدة</title>
+  <meta
+    name="description"
+    content="نبض تك: متجر إكسسوارات الموبايل، Mini UPS للراوتر، والأدوات الذكية مع توصيل لكافة المناطق والدفع نقداً عند الاستلام بالدولار، بالإضافة لقسم التطبيقات والشروحات المفيدة."
+  />
+  <meta property="og:title" content="نبض تك | متجر التقنية والأدوات الذكية" />
+  <meta
+    property="og:description"
+    content="منتجات تقنية مختارة بعناية — دفع نقدي عند الاستلام بالدولار وتوصيل سريع لكافة المناطق."
+  />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpolyline points='52 32 42 32 36 50 26 14 20 32 12 32' fill='none' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Top Announcement Strip -->
+  <div class="top-strip" id="topStrip">
+    الدفع بالدولار ($): <strong>نقداً عند الاستلام · محفظة إيفو (Evo) · فيزا</strong> · توصيل مجاني فوق <strong id="stripFreeShip">$50</strong>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="نبض تك - الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+          </svg>
+        </span>
+        <span>
+          <span id="headerBrandName">نبض تك</span>
+          <span class="brand-sub" id="headerBrandTag">أدوات ذكية · تطبيقات · توصيل</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="#store" class="nav-link active">المتجر</a>
+        <a href="#apps" class="nav-link">تطبيقات وشروحات</a>
+        <a href="#delivery" class="nav-link">التوصيل والأسئلة</a>
+        <a href="#contact" class="nav-link">تواصل معنا</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-btn" id="openCartBtn" aria-label="فتح سلة المشتريات">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-label">السلة</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <img
+            src="images/hero_tech_banner.jpg"
+            alt="مجموعة أدوات تقنية ذكية وشواحن وبطارية راوتر"
+            class="hero-media"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+          <div class="hero-content">
+            <p class="hero-kicker">مختارات التقنية اليومية · توصيل لكافة المناطق</p>
+            <h1 class="hero-title">أدوات ذكية تحتاجها كل يوم، وتطبيقات توفّر وقتك</h1>
+            <p class="hero-desc">
+              اطلب إكسسوارات الموبايل، بطاريات الراوتر Mini UPS، والشواحن الأصلية بأسعار واضحة بالدولار. اطلب عبر واتساب وادفع نقداً عند الاستلام أو عبر محفظة إيفو أو فيزا.
+            </p>
+            <div class="hero-actions">
+              <a href="#store" class="btn btn-primary">تصفّح المتجر</a>
+              <a href="#apps" class="btn btn-outline">قسم التطبيقات المجانية</a>
+            </div>
+            <div class="hero-trust">
+              <span class="trust-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+                  <circle cx="12" cy="12" r="2"></circle>
+                  <path d="M6 12h.01M18 12h.01"></path>
+                </svg>
+                نقدي ($) · إيفو · فيزا
+              </span>
+              <span class="trust-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="1" y="3" width="15" height="13"></rect>
+                  <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                  <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                  <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                </svg>
+                توصيل عبر شركات موثوقة
+              </span>
+              <span class="trust-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                ضمان فحص قبل الدفع
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store Section -->
+    <section class="section" id="store">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">المتجر</p>
+            <h2 class="section-title">أكثر المنتجات طلباً في السوق</h2>
+            <p class="section-subtitle">
+              أسعار واضحة بالدولار ($) — أضف اللي بيعجبك للسلة وأكمل طلبك برسالة واتساب وحدة.
+            </p>
+          </div>
+          <span id="productsCountLabel" style="font-size: 0.88rem; color: var(--ink-muted); font-weight: 600;"></span>
+        </div>
+
+        <div class="store-toolbar">
+          <div class="filter-tabs" id="productCategories" role="tablist" aria-label="أقسام المتجر"></div>
+
+          <div class="toolbar-inputs">
+            <div class="search-wrap">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="productSearch"
+                class="input"
+                placeholder="ابحث عن منتج..."
+                aria-label="ابحث عن منتج"
+              />
+            </div>
+
+            <select id="productSort" class="select select-compact" aria-label="ترتيب المنتجات">
+              <option value="featured">الأكثر طلباً</option>
+              <option value="price-asc">السعر: من الأقل للأعلى</option>
+              <option value="price-desc">السعر: من الأعلى للأقل</option>
+              <option value="new">الأحدث</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Apps & Guides Section -->
+    <section class="section section-alt" id="apps">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">تطبيقات وشروحات</p>
+            <h2 class="section-title">تطبيقات وأدوات مجانية ننصح بها</h2>
+            <p class="section-subtitle">
+              مجموعة مختارة من التطبيقات الآمنة والمفيدة من المتاجر الرسمية — بدون روابط مشبوهة أو نسخ معدّلة.
+            </p>
+          </div>
+          <div class="filter-tabs" id="appCategories" role="tablist" aria-label="تصنيفات التطبيقات"></div>
+        </div>
+
+        <div class="apps-grid" id="appsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Delivery & FAQ Section -->
+    <section class="section" id="delivery">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">التوصيل والدفع</p>
+            <h2 class="section-title">كيف بيوصل طلبك؟</h2>
+            <p class="section-subtitle">
+              خطوات بسيطة وواضحة بالدولار ($) — ادفع نقداً عند الاستلام، أو عبر محفظة إيفو (Evo)، أو فيزا (Visa) بالتنسيق الآمن معنا.
+            </p>
+          </div>
+        </div>
+
+        <div class="delivery-layout">
+          <div>
+            <div class="delivery-steps">
+              <article class="step-row">
+                <div class="step-num">١</div>
+                <div>
+                  <h3>اختر المنتجات وأضفها للسلة</h3>
+                  <p>تصفّح الأقسام وشوف المواصفات والأسعار النهائية بالدولار ($) بكل شفافية.</p>
+                </div>
+              </article>
+              <article class="step-row">
+                <div class="step-num">٢</div>
+                <div>
+                  <h3>اختر طريقة الدفع وأرسل الطلب عبر واتساب</h3>
+                  <p>اختر نقداً عند الاستلام أو محفظة إيفو أو فيزا، ودخل بياناتك ليجهّز الموقع رسالة الطلبية كاملة.</p>
+                </div>
+              </article>
+              <article class="step-row">
+                <div class="step-num">٣</div>
+                <div>
+                  <h3>التوصيل مع شركات ديليفري موثوقة</h3>
+                  <p>منبعث الطلبية مع شركة التوصيل، وبيتواصلوا معك قبل ما يوصل المندوب لباب بيتك.</p>
+                </div>
+              </article>
+              <article class="step-row">
+                <div class="step-num">٤</div>
+                <div>
+                  <h3>استلم وادفع بالطريقة اللي بتريحك</h3>
+                  <p>تأكد من الطلبية عند الاستلام مع إمكانية الاستبدال خلال ٤٨ ساعة لأي عطل مصنعي.</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>شو هي طرق الدفع المتاحة؟</summary>
+                <p>نقبل الدفع <strong>نقداً عند الاستلام ($)</strong>، أو عبر <strong>محفظة إيفو (Evo)</strong>، أو <strong>بطاقة فيزا (Visa)</strong>. ولحمايتك ما منطلب أرقام بطاقتك داخل الموقع — منرسل لك رابط دفع آمن أو تفاصيل التحويل عبر واتساب عند تأكيد الطلب.</p>
+              </details>
+              <details class="faq-item">
+                <summary>شو بيصير إذا وصل المنتج فيه مشكلة؟</summary>
+                <p>فيك تفحص القطعة عند الاستلام، وفي حال وجود أي عطل مصنعي خلال ٤٨ ساعة منستبدلك ياها مجاناً أو بنرجّعلك حقها.</p>
+              </details>
+              <details class="faq-item">
+                <summary>هل التطبيقات المنشورة بالموقع آمنة؟</summary>
+                <p>نعم، منشارك بس روابط رسمية (Google Play أو المواقع الرسمية للشركات) وشروحات مفيدة لاستخدامها.</p>
+              </details>
+            </div>
+          </div>
+
+          <aside class="rates-card">
+            <h3>تعرفة التوصيل التقريبية</h3>
+            <p>بتتحدد تلقائياً حسب منطقتك جوا سلة المشتريات:</p>
+            <table class="rate-table" aria-label="جدول أسعار التوصيل">
+              <thead>
+                <tr>
+                  <th>المنطقة</th>
+                  <th>المدة المتوقعة</th>
+                  <th>التكلفة</th>
+                </tr>
+              </thead>
+              <tbody id="deliveryRatesBody"></tbody>
+            </table>
+
+            <div class="free-ship-note" style="margin-top: 18px;" id="ratesFreeNote">
+              توصيل مجاني لأي طلبية بقيمة $50 أو أكثر!
+            </div>
+
+            <a href="#" id="directWaBtn" class="btn btn-whatsapp btn-block" style="margin-top: 16px;" target="_blank" rel="noopener noreferrer">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              اسألنا على واتساب قبل الطلب
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </span>
+            <span id="footerBrandName">نبض تك</span>
+          </div>
+          <p class="footer-text">
+            متجرك البسيط والموثوق لأحدث الأدوات الذكية وإكسسوارات الموبايل، مع دليل تطبيقات مجانية وشروحات يومية — توصيل لكافة المناطق ودفع نقدي، محفظة إيفو، أو فيزا.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>أقسام الموقع</h4>
+          <ul class="footer-links">
+            <li><a href="#store">المتجر والمنتجات</a></li>
+            <li><a href="#apps">التطبيقات والشروحات</a></li>
+            <li><a href="#delivery">أسعار التوصيل والأسئلة</a></li>
+            <li><button type="button" id="footerOpenCart">سلة المشتريات</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>تواصل سريع</h4>
+          <ul class="footer-links">
+            <li>واتساب الطلبات: <a href="#" id="footerWaLink" target="_blank" rel="noopener noreferrer">قريباً</a></li>
+            <li>أوقات الرد: يومياً 9 ص – 10 م</li>
+            <li>الدفع: نقداً · إيفو (Evo) · فيزا ($)</li>
+            <li><button type="button" class="owner-link" id="openOwnerBtn">إدارة المتجر (للمالك)</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> <span id="footerCopyName">نبض تك</span> — جميع الحقوق محفوظة.</span>
+        <span>مصمم ليعمل مجاناً وبسرعة عالية على الموبايل والكمبيوتر.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp CTA -->
+  <a href="#" class="wa-float" id="floatWaBtn" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+    </svg>
+  </a>
+
+  <!-- Shared Backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Cart & WhatsApp Checkout Drawer -->
+  <aside class="drawer" id="cartDrawer" aria-label="سلة المشتريات" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>سلة المشتريات</h2>
+      <button type="button" class="icon-close" id="closeCartBtn" aria-label="إغلاق السلة">✕</button>
+    </div>
+
+    <div class="drawer-body" id="cartBody"></div>
+
+    <div class="drawer-foot" id="cartFoot"></div>
+  </aside>
+
+  <!-- Product Detail Modal -->
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="icon-close modal-close" id="closeProductModal" aria-label="إغلاق التفاصيل">✕</button>
+      <div id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- App Guide Modal -->
+  <div class="modal" id="appModal" role="dialog" aria-modal="true" aria-labelledby="modalAppTitle" aria-hidden="true">
+    <div class="modal-dialog" style="max-width: 560px;">
+      <button type="button" class="icon-close modal-close" id="closeAppModal" aria-label="إغلاق الشرح">✕</button>
+      <div class="modal-content" id="appModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Owner Management Modal -->
+  <div class="modal" id="ownerModal" role="dialog" aria-modal="true" aria-labelledby="ownerModalTitle" aria-hidden="true">
+    <div class="modal-dialog" style="max-width: 640px;">
+      <button type="button" class="icon-close modal-close" id="closeOwnerModal" aria-label="إغلاق لوحة المالك">✕</button>
+      <div class="modal-content">
+        <h2 id="ownerModalTitle">إدارة المتجر (للمالك)</h2>
+        <p class="owner-hint">
+          أي تعديل هون بيتحفظ فوراً للمعاينة في متصفحك. لما تحب تثبّت التعديلات على الموقع المباشر للكل، اضغط <strong>تنزيل ملف data.js</strong> واستبدل فيه ملف <code>js/data.js</code>.
+        </p>
+
+        <div class="owner-tabs">
+          <button type="button" class="tab-btn active" data-owner-tab="settings">إعدادات المتجر</button>
+          <button type="button" class="tab-btn" data-owner-tab="add-product">إضافة منتج جديد</button>
+          <button type="button" class="tab-btn" data-owner-tab="add-app">إضافة تطبيق/شرح</button>
+        </div>
+
+        <div id="ownerTabContent"></div>
+
+        <div class="owner-actions" style="border-top: 1px solid var(--border); padding-top: 14px;">
+          <button type="button" class="btn btn-primary btn-sm" id="exportDataBtn">تنزيل ملف data.js المحدّث</button>
+          <button type="button" class="btn btn-outline btn-sm" id="resetDataBtn">استعادة البيانات الأصلية</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
